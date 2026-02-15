@@ -8,6 +8,7 @@
 **Team:**
 - Ankit Kumar (Team Leader)
 - Dhruv Rao
+- Aditya Narayan Tripathi
 
 **Problem Statement:** AI for Communities, Access & Public Impact
 
@@ -283,4 +284,5 @@ The following are explicitly OUT OF SCOPE for the initial prototype:
 - SMS gateway service availability
 - Cloud hosting infrastructure
 - Public data sources for facility information
+
 - Government scheme information availability online
